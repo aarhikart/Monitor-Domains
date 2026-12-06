@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #f6f5fb;
+  --bg-card: #ffffff;
+  --text-primary: #1b1630;
+  --text-muted: #7d7993;
+  --brand-primary: #6332eb;
+  --brand-light: #f4f1ff;
+}
+
+html,
+body {
+  background-color: #f6f5fb;
+  color: #1b1630;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sitevo-gradient {
+  background: linear-gradient(135deg, #7c4dff 0%, #6332eb 52%, #431bb0 100%);
+}
+
+.sitevo-hero-gradient {
+  background: radial-gradient(circle at 75% 20%, rgba(167, 139, 250, 0.35), transparent 55%),
+    linear-gradient(160deg, #5d35d8 0%, #3a1a8c 55%, #1d0e4b 100%);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

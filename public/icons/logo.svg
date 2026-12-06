@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="8" x2="110" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8962FF"/>
+      <stop offset="55%" stop-color="#6332EB"/>
+      <stop offset="100%" stop-color="#3F199E"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="60" y1="24" x2="60" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8DEFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="27" fill="url(#bg)"/>
+  <circle cx="60" cy="60" r="34" stroke="rgba(255,255,255,0.20)" stroke-width="3.5"/>
+  <path d="M60 25C71.5 36 76 48.5 76 60C76 72.5 68.8 83.5 60 91C51.2 83.5 44 72.5 44 60C44 48.5 48.5 36 60 25Z" fill="url(#glow)"/>
+  <path d="M32 49C41.5 52 48.5 60 50.5 70C52 77 50 84 45.5 89C37 82 31.5 71 31.5 59C31.5 55.4 31.8 52 32 49Z" fill="rgba(255,255,255,0.68)"/>
+  <path d="M88 49C78.5 52 71.5 60 69.5 70C68 77 70 84 74.5 89C83 82 88.5 71 88.5 59C88.5 55.4 88.2 52 88 49Z" fill="rgba(255,255,255,0.68)"/>
+  <circle cx="60" cy="58" r="6.5" fill="#6332EB"/>
+</svg>
