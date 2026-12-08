@@ -72,9 +72,9 @@ Sitevo continues monitoring websites and sending domain reminders even when no b
    - `src/instrumentation.ts` starts an in-process server scheduler protected by MongoDB distributed locks (`SchedulerLock` collection) when `ENABLE_INTERNAL_SCHEDULER=true`.
 2. **Serverless Hosting (Vercel)**:
    - Set `ENABLE_INTERNAL_SCHEDULER=false` in Vercel environment variables.
-   - `vercel.json` triggers `/api/cron/uptime` every 5 minutes and `/api/cron/domains` every hour.
+   - `vercel.json` includes daily cron jobs (`/api/cron/uptime` at `0 0 * * *` and `/api/cron/domains` at `0 1 * * *`), which is compatible with the **Vercel Hobby** plan (Hobby limits cron jobs to once per day).
    - Set `CRON_SECRET` in Vercel so requests to `/api/cron/*` are authenticated via `Authorization: Bearer <CRON_SECRET>`.
-   - Note: On Vercel Hobby plans, minimum cron frequency may be daily; for 5-minute intervals on Hobby, point an external cron trigger (e.g. GitHub Actions, cron-job.org, or Upstash QStash) at `GET /api/cron/uptime` with `Authorization: Bearer <CRON_SECRET>`.
+   - **For 1–5 minute uptime checks on Vercel Hobby**: either upgrade to Vercel Pro (and change `/api/cron/uptime` schedule to `*/5 * * * *`) or configure a free external cron service (e.g. `cron-job.org`, Upstash QStash, or GitHub Actions) to call `GET https://your-app.vercel.app/api/cron/uptime` every 1–5 minutes with header `Authorization: Bearer <CRON_SECRET>`.
 
 ## Production Build
 

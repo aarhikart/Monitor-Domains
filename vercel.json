@@ -3,11 +3,11 @@
   "crons": [
     {
       "path": "/api/cron/uptime",
-      "schedule": "*/5 * * * *"
+      "schedule": "0 0 * * *"
     },
     {
       "path": "/api/cron/domains",
-      "schedule": "0 * * * *"
+      "schedule": "0 1 * * *"
     }
   ]
 }
